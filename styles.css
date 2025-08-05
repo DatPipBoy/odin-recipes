@@ -1,0 +1,21 @@
+* {
+    box-sizing: border-box;
+    background-color: lightgray;
+    color: black;
+    align-: center;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+img {
+    height: 300px;
+    width: auto;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    margin: 10px;
+}
